@@ -5,7 +5,7 @@ On the way, I research and learn the tools and methods I need, and I put them in
 
 ## Selected projects
 
-### [TaskFlow AI – blueprint](https://github.com/busraknya/taskflow-blueprint)
+### [TaskFlow – blueprint](https://github.com/busraknya/taskflow-blueprint)
 `Next.js` `NestJS` `PostgreSQL` `Redis` `Kotlin` `FastAPI` `scikit-learn` `Docker`
 
 - **Problem:** Small teams lose track of who is doing what, and which tasks will be late.
@@ -27,6 +27,8 @@ On the way, I research and learn the tools and methods I need, and I put them in
 ### [AI Screenshot Organizer](https://github.com/busraknya/ai-screenshot-organizer)
 `React` `TypeScript` `FastAPI` `PyTorch` · [live demo](https://ai-screenshot-organizer-gamma.vercel.app/)
 
+*Built during my AI internship at TNC Group.*
+
 - **Problem:** Screenshots pile up, and finding one again is hard.
 - **Approach:** I trained an image model (MobileNetV2, transfer learning) on 4,500 images
   in 9 classes. You upload a batch, filter by category and download a ZIP.
@@ -44,6 +46,8 @@ On the way, I research and learn the tools and methods I need, and I put them in
 
 ### [Resolve – service request time prediction](https://github.com/busraknya/resolve-ml)
 `Python` `pandas` `scikit-learn` `Streamlit`
+
+*Built during my AI internship at TNC Group.*
 
 - **Problem:** How many days does a city service request take to close?
 - **Approach:** 1,000 closed requests from the City of Melbourne Open Data API. I compared a
